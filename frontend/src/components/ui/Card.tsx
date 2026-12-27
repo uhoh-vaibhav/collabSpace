@@ -1,0 +1,11 @@
+import type { ReactNode } from 'react';
+
+export function Card({ children, className = '' }: { children: ReactNode; className?: string }) {
+  return (
+    <div
+      className={`rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] shadow-sm ${className}`}
+    >
+      {children}
+    </div>
+  );
+}
